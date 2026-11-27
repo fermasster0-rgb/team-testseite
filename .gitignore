@@ -1,0 +1,13 @@
+# Geheimnisse
+.env
+.env.*
+
+# Systemdateien von Mac und Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / Abhängigkeiten
+.vscode/
+node_modules/
+.claude/settings.local.json
